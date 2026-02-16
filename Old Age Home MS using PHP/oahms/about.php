@@ -7,7 +7,7 @@ error_reporting(0);
 <!DOCTYPE HTML>
 <html>
 <head>
-<title>Old Age Home Management System || About us Page</title>
+<title>Old Age Home Management System || lauraa.com About us Page</title>
 <link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
 <!-- Custom Theme files -->
 <link href="css/style.css" rel='stylesheet' type='text/css' />
